@@ -6,3 +6,5 @@ def paginate(items, page, page_size):
     for i in range(start, end + 1):
         result.append(items[i])
     return result
+
+
