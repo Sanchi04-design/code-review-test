@@ -7,11 +7,4 @@ def paginate(items, page, page_size):
         result.append(items[i])
     return result
 
-
-
-
-
-
-
-
-
+abb
